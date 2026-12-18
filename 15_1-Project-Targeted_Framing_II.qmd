@@ -1,0 +1,131 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="Images/background-forest_v3.png" .center}
+
+```{r}
+library(tidyverse)
+library(kableExtra)
+library(readxl)
+```
+
+<br>
+
+::: {.r-fit-text}
+
+**Finding and Analyzing the Relevant Stakeholders**
+
+- Developing your problem framing argument
+
+:::
+
+::: r-stack
+Justin Leinaweaver (Spring 2027)
+:::
+
+::: notes
+Prep for Class
+
+1. Record Canvas submissions
+
+2. IDEA evals day
+
+<br>
+
+**SLIDE**: IDEA evals day
+
+:::
+
+
+
+## IDEA Evaluations {background-image="Images/background-forest_v3.png" .center}
+
+<br>
+
+::: {.r-fit-text}
+[https://drury.campuslabs.com/eval-home/](https://drury.campuslabs.com/eval-home/)
+:::
+
+
+
+## For Thursday {background-image="Images/background-forest_v3.png" .center}
+
+<br>
+
+**Volunteering with the James River Basin Partnership**
+
+- 11am - 1pm
+
+- Let's clean-up a local stream!
+
+
+
+
+## {background-image="Images/background-forest_v3.png" .center .smaller}
+
+**Policy Paper 2: Targeting a Stakeholder with a Call to Action**
+
+Make an argument designed to appeal directly to one, specific stakeholder whose current actions or behaviors are contributing to the environmental problem you focused on in your first paper.
+
+<br>
+
+Your paper should convince the stakeholder that:
+
+1. Our community faces an important, public environmental problem,
+
+2. Their current actions or behaviors are contributing to this problem, and
+
+3. It is in their interest to adopt a set of specific actions or new behaviors that you are recommending to them that will reduce their negative impacts on this problem
+
+::: notes
+
+This paper should be structured as a simple, five-paragraph essay with an introduction, a body consisting of three premises and a conclusion
+
+All evidence must be cited using APA formatted in-text citations and you must include a bibliography at the end of the paper
+
+The paper must be a minimum of 1,000 words (not counting the bibliography)
+
+There is no AI permitted for completing any aspect of this exercise.
+
+<br>
+
+**Questions on the assignment?**
+
+<br>
+
+For today I asked each of you to put on paper your analysis of your stakeholder using the tools and concepts we have been studying in Section 3 of the class
+
+- I'd like each of you to reflect on what you submitted and the final paper prompt in order to generate an outline for the body of this paper
+
+- Premise 1: Based on your analysis of the stakeholder, what is your best approach to convincing them we face an important, public environmental problem?
+
+- Premise 2: Based on your analysis of the stakeholder, what is your best approach to helping them recognize that their actions are contributing to the problem?
+
+- Premise 3: Based on your analysis of the stakeholder, what is the best way to frame new actions so they will be willing to act?
+
+<br>
+
+**Does what I'm asking you to work on right now make sense?**
+
+- Ok, get to work! 
+
+- In 20 minutes (or so) I want you to be able to get and give feedback on the outline
+
+<br>
+
+Ok, everybody share their draft outline with a classmate
+
+- Help each other see if what you are putting together makes sense outside your head!
+
+<br>
+
+Let's report back
+
+- Does anybody need help from the class organizing one of the premises in their paper?
+
+<br>
+
+Remaining time: Writing Workshop
+
+:::

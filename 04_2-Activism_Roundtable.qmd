@@ -1,0 +1,66 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="Images/background-forest_v3.png" .center}
+
+```{r}
+library(tidyverse)
+library(kableExtra)
+library(readxl)
+```
+
+<br>
+
+**Section 2: Identifying Community Needs**
+
+- Hosting a roundtable of community activists
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Spring 2027)
+:::
+
+::: notes
+Prep for Class
+
+1. Record Canvas submissions
+
+<br>
+
+Quick reminders
+
+- No class Tuesday (buying your time)
+
+- Thursday we meet at Ozarks Food Harvest at 11am
+
+- You must pre-register for the event (details on Canvas Modules)
+
+<br>
+
+**SLIDE**: Today we welcome guests!
+
+:::
+
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**Our Roundtable on Community Activism**
+:::
+
+- Clifford Barratt, Missouri Prairie Foundation
+
+- Kathy Christy, Missouri Coalition for the Environment and Missouri Guardrails
+
+- James Owen, Renew Missouri
+
+- Brent Stock, James River Basin Partnership
+
+- Katelyn Zach, Community Partnership of the Ozarks and State Representative for District-133
+
+
+

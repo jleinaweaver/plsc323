@@ -1,0 +1,692 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="Images/background-forest_v3.png" .center}
+
+```{r}
+library(tidyverse)
+library(kableExtra)
+```
+
+<br>
+
+### How well equipped is Springfield to solve environmental problems?
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Spring 2027)
+:::
+
+::: notes
+Prep for Class
+
+1. Review Canvas submissions
+
+2. SGF Community Focus Reports
+    - [2024 Report](https://www.cfophi.org/_files/ugd/d7e57f_a9e5c9287a324d55a114a5f6caded5ff.pdf)
+    - [2021 Report](https://028ec245-9bbf-4758-91c9-2b4b178146aa.filesusr.com/ugd/d7e57f_e7683f2f7da94064b7ea5395af28a844.pdf)
+    - [2019 Report](https://028ec245-9bbf-4758-91c9-2b4b178146aa.filesusr.com/ugd/d7e57f_add125bf604849ccb83b32f4a4b13261.pdf)
+    
+<br>
+
+**SLIDE**: Announcements!
+
+:::
+
+
+
+## Next Week {background-image="Images/background-forest_v3.png" .center}
+
+<br>
+
+**Tuesday**
+
+- No in-person class
+
+**Thursday**
+
+- Volunteering at the Springfield Conservation Nature Center
+
+- 11am to 1pm
+
+::: notes
+
+Next week is our next trip into the community to do some good!
+
+- Tuesday we won't have class which represent sme buying your time for the volunteering
+
+- Thursday we head to the Springfield Conservation Nature Center for a two-hour session
+
+<br>
+
+**Questions?**
+
+<br>
+
+**SLIDE**: Ok, let's touch base on some of the work we've done that we haven't gotten to discuss yet!
+
+:::
+
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**Our Roundtable on Community Activism**
+:::
+
+- Clifford Barratt, Missouri Prairie Foundation
+
+- Kathy Christy, Missouri Coalition for the Environment and Missouri Guardrails
+
+- James Owen, Renew Missouri
+
+- Brent Stock, James River Basin Partnership
+
+- Katelyn Zach, Community Partnership of the Ozarks and State Representative for District-133
+
+::: notes
+
+Two weeks ago we hosted a roundtable of community activists working on environmental issues
+
+- **What did you learn? What did you think?**
+
+<br>
+
+- **Lessons for overcoming collective action problems? e.g. starting or running a group?**
+
+- **Interesting or impressive policy accomplishments?**
+
+- **Any interest in working with these groups in future?**
+
+<br>
+
+**SLIDE**: Connecting some dots
+
+:::
+
+
+
+
+## {background-image="Images/background-forest_v3.png" .center .smaller}
+
+**Our Roundtable on Community Activism**
+
+- Clifford Barratt, Missouri Prairie Foundation
+- Kathy Christy, Missouri Coalition for the Environment and Missouri Guardrails
+- James Owen, Renew Missouri
+- Brent Stock, James River Basin Partnership
+- Katelyn Zach, Community Partnership of the Ozarks and State Representative for District-133
+
+
+**Processes of Domestic Policy-Making**
+
++ DOC'S KEY approach (Hughes 2007)
+
++ The Collaborative Approach (Clarke and Peterson 2016)
+
+::: notes
+
+**What elements of the domestic processes of policy-making that we reviewed in class did you hear in the roundtable discussion?**
+
+- *See notes below*
+
+<br>
+
+**SLIDE**: Let's connect more dots!
+
+<br>
+
+*Chapter Notes*
+
+DOC'S KEY approach (Hughes 2007, ch4)
+
+- People matter and perspectives differ (even on identical events)
+- Three types of problem and unstructured are the hardest to solve
+- Some really important concerns raised here about not confusing problems with strategies, but maybe not enough from him on how to do it well. 
+- Problem and outcome
+- Avoid letting strategies be presented as the problem
+- Problems are neutral and don't typically need 'must' or 'should'
+- DOC'S KEY: 
+    - Definition (problem and outcome; avoid letting strategies be presented as the problem; problems are neutral and don't typically need 'must' or 'should'), 
+    - Objectives (set clear targets), 
+    - Constraints (be aware of boundaries, limitations, assumptions, unacceptable impacts),
+    - Strategies (Brainstorm and be creative), 
+    - Keepers (Choose the best strategy), 
+    - Experiment (Test a strategy and adapt), 
+    - Yes! (Implement)
+
+<br>
+
+Clark and Peterson "Collaborative Approach"
+
+- Is an adaptive process
+- Uses the most appropriate science and technology
+- Is implementable
+- Incurs low transaction costs
+- Has appropriate funding
+- Is measurable
+- Is socially legitimate
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+:::: {.columns}
+::: {.column width="40%"}
+![](Images/09_1-Ozark_Food_Harvest.jpg)
+:::
+
+::: {.column width="5%"}
+
+:::
+
+::: {.column width="55%"}
+
+::: {.fragment}
+
+Hughes (2006): DOC'S KEY
+
+- **D**efinition
+- **O**bjectives
+- **C**onstraints
+- **S**trategies
+- **K**eepers
+- **E**xperiment
+- **Y**es!
+
+:::
+:::
+::::
+
+::: notes
+
+Last week we volunteered at Ozark's Food Harvest
+
+- **How was that experience for you?**
+
+<br>
+
+Let's apply our process models to that experience!
+
+- **REVEAL**
+
+- My interest is primarily on the DOC piece of this as that is what we experienced
+
+- We don't know what they've tried and failed with in the past
+
+<br>
+
+- **D: What is the problem we were working on?**
+
+- **O: What were the objectives of the session?**
+
+- **C: How did constraints shape our assigned work?**
+
+<br>
+
+Now do this exercise again, but focus entirely on your experience as a volunteer
+
+- **What specifically were you asked to do last Thursday?**
+
+<br>
+
+**How did they structure YOUR PERSONAL experience in order to make you glad to be doing it and willing to do it again in the future?**
+
+- *Apply each of the DOC to that experience*
+
+- *Was the goal recruiting and retaining volunteers or maximizing work output?*
+
+<br>
+
+**In all honest sincerity, did you enjoy the volunteering session they organized? Why or why not?**
+
+<br>
+
+**Would you do it again, even if not required by a class, courtroom or outside pressure? Why or why not?**
+
+<br>
+
+**SLIDE**: Applying Clark and Peterson
+
+<br>
+
+*DOC'S KEY notes*
+
+- Definition (problem and outcome; avoid letting strategies be presented as the problem; problems are neutral and don't typically need 'must' or 'should'), 
+- Objectives (set clear targets), 
+- Constraints (be aware of boundaries, limitations, assumptions, unacceptable impacts), 
+- Strategies (Brainstorm and be creative), 
+- Keepers (Choose the best strategy), 
+- Experiment (Test a strategy and adapt), 
+- Yes! (Implement)
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+:::: {.columns}
+::: {.column width="65%"}
+
+**The Collaborative Approach (Clarke & Peterson 2016)**
+
+- Is an adaptive process
+- Uses the most appropriate science and technology
+- Is implementable
+- Incurs low transaction costs
+- Has appropriate funding
+- Is measurable
+- Is socially legitimate
+
+:::
+
+::: {.column width="35%"}
+
+<br>
+
+<br>
+
+![](Images/09_1-Ozark_Food_Harvest.jpg)
+:::
+::::
+
+::: notes
+
+**What elements of Clarke & Peterson's (2016) collaborative approach were in evidence in our work at OFH?**
+
+<br>
+
+**Thinking like a designer of policy solutions to concrete problems, what lessons can we take from our experiences last week?**
+
+<br>
+
+**SLIDE**: Moving forward with Section 2 of our class
+
+:::
+
+
+
+
+## Semester Outline {background-image="Images/background-forest_v3.png" .center}
+
+<br>
+
+Section 2: Identifying Community Needs
+
+- Wk 5 - Volunteering at Ozarks Food Harvest
+- Wk 6 - Analyzing our Community's Environmental Needs
+- Wk 7 - Volunteering at the Nature Center
+- Wk 8 - Making an Argument for Action
+
+::: notes
+
+Our aim for Section 2 of the class is to get out into the community in order to help us select the environmental problem we will focus on in the second half of the semester
+
+- Over the next few weeks we will meet with Drury reps, and volunteer with the Nature Center, and develop arguments for action
+
+- Should be fun!
+
+<br>
+
+**SLIDE**: Our focus today is on the reporting SGF has been doing about its own efforts on the issues we care about
+
+:::
+
+
+
+
+
+
+## {background-image="Images/background-forest_v3.png"}
+
+![](Images/03_1-SGF_Community_Report21.png){.absolute left=0 bottom=190 width="325"}
+
+![](Images/03_1-SGF_Community_Report.png){.absolute left=350 bottom=190 width="325"}
+
+![](Images/06_1-SGF_Community_Focus_Report2026.png){.absolute right=0 bottom=150 width="350"}
+
+::: notes
+
+**Was this your first time reading any of these reports?**
+
+- **Big picture, what did you think of them?**
+
+<br>
+
+*Encourage broad discussion on reflections*
+
+<br>
+
+**SLIDE**: Evaluating the source
+
+:::
+
+
+
+
+
+## Evaluating the Source {background-image="Images/background-forest_v3.png"}
+
+![](Images/03_1-SGF_Community_Report21.png){.absolute left=0 bottom=190 width="325"}
+
+![](Images/03_1-SGF_Community_Report.png){.absolute left=350 bottom=190 width="325"}
+
+![](Images/06_1-SGF_Community_Focus_Report2026.png){.absolute right=0 bottom=150 width="350"}
+
+::: notes
+
+Talk to me about these reports as sources of information about our community
+
+- **What did you learn about these reports in terms of their validity and reliability based on how they present themselves in the writing?**
+
+-*ON BOARD: Elements that boost your confidence vs elements that lower it*
+
+<br>
+
+- **Who are the sources of this information?**
+
+- **Who decides on the topics to focus on? e.g. Who is the agenda setter?**
+
+- **Who does the actual writing?**
+
+- **What do you think of the caliber of the writing? Are these well written?**
+
+<br>
+
+**How do the SGF Community Focus Reports fit in the material we covered in the Munger chapter last class?**
+
+- **What role are they trying to play in our community?**
+
+- (**SLIDE**)
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**Policymaking Pre-Requisites**
+
+<br>
+
+You must convince the community that:
+
+1. We have a public problem, and
+
+2. We require a collective decision to solve it
+:::
+
+::: notes
+
+I see these reports VERY much as an effort to "decide how to decide"!
+
+- The pre-reqs in action!
+
+<br>
+
+Let's keep these two tasks in mind later in our class today when we discuss the challenges you highlighted in your Canvas submissions
+
+<br>
+
+**SLIDE**: But first, let's start with what you identified as the "most impressive accomplishments" from the last three reports
+
+:::
+
+
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+### What are Springfield's "most impressive accomplishments" over the last five years?
+
+::: notes
+
+*ON BOARD: col 1 with room to match "why" to each in col 2*
+
+- Help me list all of the "most impressive accomplishments" from the last three Springfield Community Focus Reports submitted to Canvas.
+
+- Tell me what happened and in which report we can read about it
+
+<br>
+
+**Ok, analysis time. Why are these the "big" accomplishments?**
+
+- **In other words, and based on this list, what are the criteria you were using for choosing what is and is not "impressive"?**
+
+<br>
+
+Don't forget to reflect on your own assumptions and biases along the way!
+
+- **What do we learn from this list of criteria about you as a group of community problem-solvers?**
+
+<br>
+
+Remember, we have to constantly be interrogating our own assumptions as we go or we are liable to stumble into problems that could have been avoided.
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+### What do the reports highlight as the reasons for these "most impressive accomplishments"?
+
+::: notes
+
+*ON BOARD: col 2 next to each accomplishment*
+
+- **Per the reports, what are the specific reasons we accomplished these "impressive" things? How do the reports explain them?**
+
+<br>
+
+**Any overlap in this list with the mechanisms we brainstormed using our case studies last week?**
+
+- **Would we have been able to predict these using our theories of local problem-solving?**
+
+<br>
+
+*Class notes*
+
+P(Success) increases when**
+
+- The visibility of the problem increases
+- The threat of harm is imminent
+- The source of the problem is clear
+- The greater the agreement on the cause of the problem
+- The size of the impacted community is smaller
+- The community has a greater sense of shared values
+- The community has a demonstrated pattern of activism
+- The community is more affluent
+- The money available to act is greater
+- The plan includes criteria for measuring effectiveness
+- The plan includes greater levels of community involvment
+- The plan changes incentives (carrots or sticks)
+
+<br>
+
+**SLIDE**: Challenges time!
+
+:::
+
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+### What are the "specific challenges we have been unable to address" over the last five years?
+
+::: notes
+
+*ON BOARD: col 3*
+
+- Help me list all of the "specific challenges we have been unable to address" from the last three Springfield Community Focus Reports submitted to Canvas.
+
+- Tell me what happened and in which report we can read about it
+
+<br>
+
+**Per the reports, why are we struggling to overcome these challenges?**
+
+- **How do the reports explain the lack of progress?**
+
+<br>
+
+**Any overlap in this list with the mechanisms we brainstormed using our case studies last week?**
+
+- **Would we have been able to predict these challenges using our theories of local problem-solving?**
+
+<br>
+
+Let's rank these challenges
+
+- **Which specific challenges are the most important for Springfield to address? Why?**
+
+- I know I'm asking for value-based judgements here, but I' understand that.'m curious to learn more about your values.
+
+<br>
+
+**SLIDE**: Evaluate the pre-reqs
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**Policymaking Pre-Requisites**
+
+<br>
+
+You must convince the community that:
+
+1. We have a public problem, and
+
+2. We require a collective decision to solve it
+:::
+
+::: notes
+
+Let's now talk about the role of these reports in the policymaking process.
+
+<br>
+
+**How effectively do you think these reports are making the pre-req arguments on these specific challenges?**
+
+- **Which ones are they doing the best job with? Why?**
+
+- **Which the weakest? Why?**
+
+:::
+
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+### How well equipped is Springfield to solve environmental problems?
+
+::: notes
+
+Big picture, where do we end up in our evaluation of Springfield as a community prepared to solve big problems?
+
+<br>
+
+**What kind of picture does the current report present of our local community?** 
+
+- **e.g. big picture strengths and weaknesses?**
+
+<br>
+
+**SLIDE**: For next class
+
+:::
+
+
+
+
+## For Next Class {background-image="Images/background-forest_v3.png" .center}
+
+<br>
+
+::: {.r-fit-text}
+
+**Engaging with Campus Advocacy**
+
+- The President's Council on Sustainability
+
+- Think Green!
+
+- Student Government Association
+
+:::
+::: notes
+
+Next class we'll be inviting reps from these groups into our class
+
+<br>
+
+My aim is for us to pick their brains about:
+
+1. The most pressing (short-term) environmental concerns on campus
+
+2. The longer-term concerns on campus
+
+3. Their experience of problem-solving on campus along with advice on getting things done, and
+
+4. Their thoughts about engaging the student body on these issues
+
+<br>
+
+**SLIDE**: To get ready for that meeting, I'd like each of you to collect some information from the Drury student body
+
+:::
+
+
+
+
+## Let's collect some data! {background-image="Images/background-forest_v3.png" .center}
+
+1. How satisfied are you with the natural environment of Drury's campus overall? (5 point scale)
+
+2. If you could change one thing about Drury's natural environment, what would it be?
+
+3. How familiar are you with the activities of the President’s Council on Sustainability? (5 point scale)
+
+4. What is the last concrete action taken on campus to improve our natural environment that you remember hearing about?
+
+::: notes
+
+Our goal for the next class is to collect a bunch of information on how the Drury community views our campus environment. 
+
+- I want each of you to collect data from AT LEAST four Drury students and report back on the following questions
+
+<br>
+
+**Questions?**
+
+- See you on Thursday!
+
+<br>
+
+Canvas ASSIGNMENT: Gather information from Drury students about how they view the campus environment
+
+Our goal for the next class is to collect a bunch of information on how the Drury community views our campus environment. I want each of you to collect data from AT LEAST four Drury students and report back on the following questions
+
+1. How satisfied are you with the natural environment of Drury's campus overall?
+    - (5 point scale: 1. Not at all satisfied, 2. Slightly satisfied, 3. Moderately satisfied, 4. Very satisfied, 5. Extremely satisfied)
+2. If you could change one thing about Drury's natural environment, what would it be?
+3. How familiar are you with the activities of the President’s Council on Sustainability?
+    - (5 point scale: 1. Not at all familiar, 2. Slightly familiar, 3. Moderately familiar, 4. Very familiar, 5. Extremely familiar)
+4. What is the last concrete action taken on campus to improve our natural environment that you remember hearing about?
+
+:::

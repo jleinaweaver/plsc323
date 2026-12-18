@@ -1,0 +1,237 @@
+---
+format: revealjs
+---
+
+
+## {background-image="Images/00-environment_picture_v2.png"}
+
+::: {.r-fit-text}
+**Designing Solutions for Environmental Problems**
+
+*Dr. Justin Leinaweaver, Certificate Director*
+:::
+
+::: notes
+
+Our progress on improving environmental quality, at least in the developed world, has been really impressive over time
+
+- In the US we no longer have rivers catching on fire
+
+- We've dramatically cut the rates of acid rain that were destroying our crops
+
+- And we've slowly but surely been tackling smog problems around the country
+
+<br>
+
+The problems is that we've essentially taken care of all the low hanging fruit
+
+- What's left are the REALLY hard problems
+
+- Most people are happy to pay the costs to reduce sooty smog, but much harder to sell extra costs to reduce basically invisible particulate matter from the air that is also incredibly dangerous to human health
+
+- Nobody wants the Cuyahoga river to catch on fire, but once that risk is gone should we continue to shut down large factories to protect endangered species of fish?
+
+<br>
+
+The aim of this certificate is to give you a crash-course in the skills you need to engage in this kind of much harder environmental problem-solving
+
+<br>
+
+**SLIDE**: The intro to the certificate...
+
+<br>
+
+*Website Description*
+
+The long-term success of any society is inextricably linked to its ability to maintain the health of its environment. Environmental problems arise as unintended side-effects of consumers seeking to provide for themselves, business owners seeking to earn profits, and government representatives seeking to stay in power. Therefore, solving environmental problems can only be successful over time if policies are carefully designed to ensure the sustainability of the resource and the community that depends on it in equal measure. This certificate aims to provide students with the skills necessary to understand and address complex environmental problems in this way.
+
+Real-World Experience
+
+You will identify, evaluate, and propose the solution for an environmental problem that is implementable in the short-to-medium term, feasible in terms of the community’s resources, and sensitive to the needs of the key interests in the society whose buy-in will be required to achieve long-term success. In these capstone projects, students might:
+
+- Create a plan to strengthen Missouri’s Renewable Portfolio Standards
+- Implement stronger standards governing the use of waterways in the Ozarks
+- Propose new standards for the city of Springfield to require greater use of renewable energy by consumers or corporations
+- Propose new funding mechanisms for the city of Springfield in order to facilitate specific environmental objectives
+- Design city ordinances to change Springfield land use policies related to siting of locally undesirable land uses
+
+:::
+
+
+
+## {background-image="Images/01-2-forest_protest.jpg" .center}
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+### [The Individual, Society and the Environment (PLSC 223)]{style="color:white;"}
+
+::: notes
+
+PLSC 223 is an "exploration of how our environment shapes human behavior and how individuals and societies shape the environment."
+
+- In this class we tackle the big picture relationship between human beings and the environment 
+<br>
+
+We examine how our relationship to the environment has changed over time through art, literature and public policy
+
+<br>
+
+We also grapple with the "aims" of modern environmentalism
+
+- Should our goal be to "preserve" a natural environment or "conserve" it for use and prduction?
+
+- What does it mean to be a "green" consumer? Is it actually possible?
+
+- What should we do about the fact that many environmental harms disproportionately impact marginalized communities?
+
+<br>
+
+**SLIDE**: From there we send you to Dr. Jansen
+
+:::
+
+
+
+## {background-image="Images/00-PFAS_v2.png" .center}
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+### [Science of the Environment (BIOL 163)]{style="color:black;"}
+
+::: notes
+
+In BIOL 163 Dr. Jansen gives you a crash course in the science underpinning many of today's most pressing environmental challenges.
+
+- We will be hard pressed to solve any of the problems we face unless we understand the causal  mechanisms themselves
+
+<br>
+
+Always good to get a natural scientist's view on this stuff even if we need to find a way to sell him on being a little more optimistic in class!
+
+<br>
+
+**SLIDE**: And since money makes the world go round
+
+:::
+
+
+
+## {background-image="Images/00-smog.jpg"}
+
+### [Intro to Environmental Economics (ECON 225)]{style="color:white;"}
+
+::: notes
+
+Your third course in the certificate is ECON 225
+
+- Given the economic basis of our society there's no way around it, you have to learn to speak econ if you want to engage in community problem-solving!
+
+<br>
+
+The key inputs to policy-making have their roots in economics
+
+- The basics of supply and demand PLUS
+
+- The complexities of externalities and how societies deal with market failures
+
+<br>
+
+**SLIDE**: That brings us to the capstone
+
+:::
+
+
+
+
+## Environmental Policy {background-image="Images/background-forest_v3.png"}
+
+![](Images/00-Capstone6.jpg){.absolute right=0 bottom=0 width="400"}
+
+![](Images/00-Capstone5.jpg){.absolute right=350 width="400"}
+
+![](Images/00-Capstone1.jpg){.absolute right=0 top=0 width="400"}
+
+![](Images/00-Capstone3.jpg){.absolute left=0 width="250"}
+
+![](Images/00-Capstone4.jpg){.absolute left=100 bottom=0 width="400"}
+
+::: notes
+
+Finally you will take PLSC 323 which is the capstone in the certificate
+
+- In this class I give you a crash course in public policy-making while we work through a current problem in our community and get out into the community as active volunteers
+
+- This semester we've volunteered at the Nature Center, the Community Gardens, the Watershed Committee of the Ozarks, Ozark Food Harvest and with the Greenways Trails
+
+<br>
+
+Ok, enough of me!
+
+- I have three students here from our current capstone to talk to you about their work this semester
+
+- Each student has focused on a different local environmental problem
+
+- And each is now developing an argument that targets one stakeholder in our community whose behavior we would like to change.
+
+<br>
+
+**Students: Examples of problems and targeted stakeholders**
+
+<br>
+
+**SLIDE**: Q&A time
+
+:::
+
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**Designing Solutions for Environmental Problems**
+
+- The Individual, Society and the Environment (PLSC 223)
+
+- Science of the Environment (BIOL 163)
+
+- Intro to Environmental Economics (ECON 225)
+
+- Issues in Environmental Policy (PLSC 323)
+:::
+
+::: notes
+
+Q&A time
+
+:::
+
+

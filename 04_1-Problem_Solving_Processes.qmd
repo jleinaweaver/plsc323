@@ -1,0 +1,924 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="Images/background-forest_v3.png" .center}
+
+```{r}
+library(tidyverse)
+library(kableExtra)
+```
+
+<br>
+
+::: {.r-fit-text}
+
+**Effective Policies Require Community Buy-in**
+
+- Textbook processes of community problem-solving
+
+:::
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Spring 2027)
+:::
+
+::: notes
+Prep for Class
+
+1. Check Canvas submissions
+
+2. Make sure the OFH event code is on the Canvas assignment
+
+3. The IDEA: Use DOC'S KEY to fill out the whiteboard THEN use C&P to modify and tweak
+
+<br>
+
+Readings
+
+1. Clarke, T., & Peterson, T. R. (2016). *Environmental Conflict Management*. SAGE Publications, Inc. **ONLY chapters 1 and 2**
+2. Hughes, J. W. (2007). *Environmental problem solving: A how-to guide*. University Press of New England. **ONLY chapter 4**
+
+<br>
+
+**SLIDE**: Plan for next week
+
+:::
+
+
+
+## Next Week {background-image="Images/background-forest_v3.png" .center}
+
+<br>
+
+**Tuesday**: No in-person class
+
+<br>
+
+**Thursday**: Volunteering at Ozarks Food Harvest
+
+- 11am to 1pm
+
+- You must register on their system BEFORE the session
+
+- Please carpool (parking is VERY limited)
+
+::: notes
+
+Next week will be our first chance to get out into the community and do some good!
+
+- Tuesday we won't have class which represent sme buying your time for the volunteering
+
+- Thursday we head to Ozarks Food Harvest for a two-hour session
+
+<br>
+
+The instructions to register for the session are on Canvas
+
+- **Questions?**
+
+<br>
+
+This week we wrap up the first section of our class which was meant to introduce you to environmental policymaking
+
+- **SLIDE**: speedy recap
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png"}
+
+::: {.r-fit-text}
+**Section 1: Introduction to Environmental Policymaking**
+:::
+
+![](Images/01_1-cartoon_lake.jpg){.absolute bottom=0 left=100 width="800"}
+
+::: {.fragment}
+![](Images/02_1-Oregon_Wilderness2.png){.absolute bottom=0 left=100 width="700"}
+:::
+
+::: {.fragment}
+![](Images/04_1-Drury_Stone_Chapel.jpg){.absolute bottom=0 left=100 width="750"}
+:::
+
+::: {.fragment}
+![](Images/03_1-Public-Policy-Research.jpg){.absolute bottom=0 left=100 width="900"}
+:::
+
+::: {.fragment}
+![](Images/02-1-Munger_Fig2-3.png){.absolute bottom=0 left=200 width="575"}
+:::
+
+::: {.fragment}
+![](Images/02_1-case_studies.png){.absolute bottom=100 left=100 width="950"}
+:::
+
+::: notes
+
+So far this semester we've:
+
+- Simulated a resource distribution problem, 
+
+- **REVEAL**: Debated the wilderness and tracked its evolution over time, 
+- **REVEAL**: Explored our Drury backyard, 
+
+- **REVEAL**: Reflected on the what's and why's of policymaking, and 
+
+- **REVEAL**: Mapped out the pre-requisites for making new policy in a community
+
+- **REVEAL**: Then, last week, we explored case studies of success and failure
+
+<br>
+
+**SLIDE**: We've done all this to hopefully reinforce some important problem-solving advice in your minds
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+
+::: {.r-fit-text}
+**Section 1: Introduction to Environmental Policymaking**
+:::
+
+:::: {.columns}
+::: {.column width="60%"}
+
+<br>
+
+<br>
+
+### How does thinking about "politics" help us solve problems?
+
+:::
+::: {.column width="40%"}
+
+![](Images/04_1-Problem_Solvers.jpg)
+
+:::
+::::
+
+::: notes
+
+*Encourage this discussion*
+
+<br>
+
+A few things I'd throw in the mix:
+
+FIRST, problem-solvers know that all problems are rooted in specific communities
+
+- This means you have to understand the established stakeholders and rules BEFORE you can propose a solution
+
+<br>
+
+SECOND, problem-solvers know that solutions aren't worth the paper they are written on unless the community recognizes them as legitimate
+
+- I would rather have weaker rules that the community accepts over strong rules the community opposes
+
+- I want to change behavior in ways that don't require strict oversight and enforcement
+
+<br>
+
+THIRD, problem-solvers know that all solutions impose costs on specific groups and they work to make sure those costs are addressed or considered carefully
+
+<br>
+
+**SLIDE**: Lessons from thinking about the environment
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**Section 1: Introduction to Environmental Policymaking**
+:::
+
+:::: {.columns}
+::: {.column width="40%"}
+
+![](Images/05_1-SGF_Park.jpg)
+
+:::
+::: {.column width="60%"}
+
+<br>
+
+<br>
+
+<br>
+
+### How does thinking about the "environment" help us solve problems?
+
+:::
+::::
+
+::: notes
+
+*Encourage this discussion*
+
+<br>
+
+FIRST, problem-solvers know that ALL environmental problems are at their root a dispute over definitions
+
+<br>
+
+SECOND, problem-solvers know that learning about how others define the "environment" tells you a ton about who they are, what they want and how you can appeal to them
+
+<br>
+
+THIRD, problem-solvers know that problem definitions narrow the policy design options that a stakeholder is willing to consider
+
+- Therefore, win the problem framing, win the policy
+
+<br>
+
+**SLIDE**: Lessons from thinking about policy-making
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**Section 1: Introduction to Environmental Policymaking**
+:::
+
+:::: {.columns}
+::: {.column width="60%"}
+
+<br>
+
+<br>
+
+### What baseline arguments do problem-solvers need to make BEFORE designing a solution?
+
+:::
+::: {.column width="40%"}
+
+![](Images/05_1-outdoor-public-speaking.jpg)
+
+:::
+::::
+
+::: notes
+
+**What baseline arguments do problem-solvers make BEFORE designing a solution?**
+
+<br>
+
+BEFORE designing any policy you must first make TWO separate and convincing arguments:
+
+1. This is a public, not an individual problem
+
+2. It should be addressed collectively not privately
+
+<br>
+
+Important for us to realize the groundwork that must be completed before policy design truly comes into play.
+
+- Solving community problems are not for the faint at heart.
+
+- HOWEVER, if you lay the groundwork appropriately, the next steps become feasible!
+
+<br>
+
+**SLIDE**: Lessons from analyzing case studies
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**Section 1: Introduction to Environmental Policymaking**
+:::
+
+<br>
+
+### We are MORE/LESS likely to solve an environmental problem when...
+
+- The problem looks like X
+
+- The community looks like Y
+
+- The action taken looks like Z
+
+::: notes
+
+**For the purposes of problem-solving, what did we learn from our success and failure case studies last week?**
+
+- **Are there certain kinds of environmental problem, community or policy approach that is more or less likely to succeed?**
+
+<br>
+
+**SLIDE**: Today we add process to all of this
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+<br>
+
+::: {.r-fit-text}
+
+**Engaging with the Domestic Policy-Making Process**
+
++ DOC'S KEY approach (Hughes 2007)
+
++ The Collaborative Approach (Clarke and Peterson 2016)
+
+:::
+
+::::: {.fragment}
+
+:::: {.columns}
+::: {.column width="50%"}
+
+<br>
+
+**Drury problem to focus on?**
+:::
+
+::: {.column width="50%"}
+![](Images/04_1-Drury2.webp){.absolute width="350"}
+:::
+::::
+:::::
+
+::: notes
+
+All of this brings us to our work for today.
+
+- There are many, many textbooks out there all grappling with environmental problems from a variety of perspectives.
+
+<br>
+
+I chose these books to give you a few different perspectives on the process
+
+- Hughes (2007) is a treatment produced by an independent publisher that aims to be user friendly and accessible
+
+- Clarke and Peterson (2016) represents an approach rooted in the communications and management literatures
+
+<br>
+
+**In big picture terms, did any one of these approaches or styles speak to you more than the others?**
+
+<br>
+
+**REVEAL**: I'd like us to have a specific, local environmental problem in mind as we discuss these approaches
+
+- **What do you guys want to use as our example?**
+
+<br>
+
+*Split class into 3 or 4 groups (maximize board space)*
+
+- Go sit with your group!
+
+<br>
+
+**SLIDE**: Let's start by applying the Hughes (2007) to our chosen problem
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**The DOC'S KEY Approach (Hughes 2007)**
+:::
+
+- **D**efinition
+- **O**bjectives
+- **C**onstraints
+- **S**trategies
+- **K**eepers
+- **E**xperiment
+- **Y**es!
+
+::: notes
+
+Here's the Hughes (2007) approach he has coined as DOC'S KEY
+
+- It is, essentially, a seven step process for problem-solving
+
+<br>
+
+One of the elements I like a great deal from this book is Hughes discussion of constructing a problem definition
+
+- **What is Hughes advice for us about constructing a definition? (e.g. the "D" in DOC'S KEY)**
+
+<br>
+
+1. He suggests there are three types of problem and that "unstructured" is the hardest to solve
+
+    - "right-wrong problem" (e.g. math problems, puzzles, standardized test questions)
+    - "rule-laden problem" (e.g. problem-solver bound by established rules or procedures; legal problems, recipes, tax prep)
+    - "unstructured problems" (e.g. no right or wrong answer and no established rules to follow)
+
+2. Some really important concerns raised here about not confusing problems with strategies
+    
+    - Avoid letting strategies be presented as the problem
+    - Problems are neutral and don't typically need 'must' or 'should'
+
+<br>
+
+**Ok groups, get ready to report back on how you would apply the "D" of DOC'S KEY to our chosen problem**
+
+- Groups, work directly on the board!
+
+- *They will need A LOT of feedback on this step!*
+
+- *REPORT BACK*
+
+<br>
+
+**Groups, now tackle the "O"**
+
+- e.g. objectives meaning clear targets 
+
+- "Useful objectives are specific, measurable, attainable, and reasonable; they also include an explicit timetable for completion" (p48).
+
+- *REPORT BACK*
+
+<br>
+
+**Groups, now tackle the "C"**
+
+- e.g. constraints meaning boundaries, limitations, assumptions, unacceptable impacts
+
+- *REPORT BACK*
+
+<br>
+
+**Ok groups, given these objectives and constraints brainstorm some possible strategies we could consider**
+
+- *REPORT BACK*
+
+<br>
+
+**Ok groups, pick a strategy and give us a way to experiment with it**
+
+- What could we try and how would we know if it is working?
+
+- *REPORT BACK*
+
+<br>
+
+**SLIDE**: Ok, let's take a step back and evaluate Hughes (2007) in big picture terms
+
+<br>
+
+*Chapter Notes*
+
+DOC'S KEY approach (Hughes 2007, ch4)
+
+- People matter and perspectives differ (even on identical events)
+
+- Three types of problem and unstructured are the hardest to solve
+
+- Some really important concerns raised here about not confusing problems with strategies, but maybe not enough from him on how to do it well. 
+
+- Problem and outcome
+
+- Avoid letting strategies be presented as the problem
+
+- Problems are neutral and don't typically need 'must' or 'should'
+
+- DOC'S KEY: 
+
+    - Definition (problem and outcome; avoid letting strategies be presented as the problem; problems are neutral and don't typically need 'must' or 'should'), 
+    - Objectives (set clear targets), 
+    - Constraints (be aware of boundaries, limitations, assumptions, unacceptable impacts), 
+    - Strategies (Brainstorm and be creative), 
+    - Keepers (Choose the best strategy), 
+    - Experiment (Test a strategy and adapt), 
+    - Yes! (Implement)
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**The DOC'S KEY Approach (Hughes 2007)**
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+- **D**efinition
+- **O**bjectives
+- **C**onstraints
+- **S**trategies
+- **K**eepers
+- **E**xperiment
+- **Y**es!
+:::
+
+::: {.column width="50%"}
+
+<br>
+
+**Evaluate**
+
+1. Strengths of the approach?
+
+2. Weaknesses of the approach?
+:::
+::::
+
+::: notes
+
+Big picture, let's evaluate this process
+
+- **What are the strengths and weaknesses of DOC'S KEY?**
+
+<br>
+
+*REPORT BACK and DISCUSS*
+
+<br>
+
+**Is there anything else in this chapter or approach you want to highlight or unpack?**
+
+<br>
+
+**SLIDE**: On to the next approach!
+
+<br>
+
+DOC'S KEY approach (Hughes 2007, ch4)
+
+- People matter and perspectives differ (even on identical events)
+
+- Three types of problem and unstructured are the hardest to solve
+
+- Some really important concerns raised here about not confusing problems with strategies, but maybe not enough from him on how to do it well. 
+
+- Problem and outcome
+
+- Avoid letting strategies be presented as the problem
+
+- Problems are neutral and don't typically need 'must' or 'should'
+
+- DOC'S KEY: 
+
+    - Definition (problem and outcome; avoid letting strategies be presented as the problem; problems are neutral and don't typically need 'must' or 'should'), 
+    - Objectives (set clear targets), 
+    - Constraints (be aware of boundaries, limitations, assumptions, unacceptable impacts), 
+    - Strategies (Brainstorm and be creative), 
+    - Keepers (Choose the best strategy), 
+    - Experiment (Test a strategy and adapt), 
+    - Yes! (Implement)
+
+:::
+
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**The Collaborative Approach (Clarke & Peterson 2016)**
+:::
+
+- Is an adaptive process
+- Uses the most appropriate science and technology
+- Is implementable
+- Incurs low transaction costs
+- Has appropriate funding
+- Is measurable
+- Is socially legitimate
+
+::: notes
+
+Alright groups, help me step through each of these pieces of advice
+
+- **How do these elements change or improve our current plan?**
+
+- **Are we clear on each of these?**
+
+<br>
+
+*REPORT BACK and DISCUSS*
+
+<br>
+
+**SLIDE**: Big picture evaluation
+
+<br>
+
+Points to Discuss
+
+**FIRST, p16-18 lays out the conditions required to implement a truly "collaborative approach." The question is, are these conditions realistic under real-world conditions? Why or why not?**
+    
+- Makes a strong case for why a collaborative approach matters but the "required conditions" sound incredibly hard to achieve at anything but the very local level. 
+1. Representation of multiple interests
+2. voluntary participation
+3. direct engagement
+4. mutual agreement on process
+5. mutual agreement on decisions.
+    
+<br>
+
+**SECOND, how substantial are the possible benefits of this approach on p18 and 19?**
+
+- **Do these benefits outweigh the challenges we just discussed? Why or why not?**
+    
+<br>
+
+**Is there anything else in this chapter or approach you want to highlight or unpack?**
+
+<br>
+
+The Collaborative Approach to Environmental Conflict (C&P 2016, ch1 and 2)
+
+- Makes a strong case for why a collaborative approach matters but the "required conditions" sound incredibly hard to achieve at anything but the very local level
+
+- Required conditions for a collaborative approach (p16-18): Representation of multiple interests, voluntary participation, direct engagement, mutual agreement on process, mutual agreement on decisions
+
+- Chapter 1: Frames environmental conflict management as a communication process (2). Environmental problem-solving requires interdisciplinary approaches (4) to produce solutions that respect the identity (4) and culture (5) of the stakeholders, accounts for scientific uncertainty (7) and the discrepancies between issues and political boundaries (8).
+
+- Chapter 2:
+
+    - Complexity and difficulty of solving env problems encourage us to use a process that includes 11 important elements (p12)
+    - Collaborative process should be adaptable, rely on appropriate science and tech, be implementable and have low transaction costs, has appropriate funding, is measurable, is socially legitimate
+    - Required conditions for a collaborative approach (p16-18): Representation of multiple interests, voluntary participation, direct engagement, mutual agreement on process, mutual agreement on decisions
+    - Benefits listed p18-
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+::: {.r-fit-text}
+**The Collaborative Approach (Clarke & Peterson 2016)**
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+- Is an adaptive process
+- Uses the most appropriate science and technology
+- Is implementable
+- Incurs low transaction costs
+- Has appropriate funding
+- Is measurable
+- Is socially legitimate
+:::
+
+::: {.column width="50%"}
+
+<br>
+
+**Evaluate**
+
+1. Strengths of the approach?
+
+2. Weaknesses of the approach?
+:::
+::::
+
+::: notes
+
+Big picture, let's evaluate this process
+
+- **What are the strengths and weaknesses of Clarke & Peterson's model?**
+
+<br>
+
+*REPORT BACK and DISCUSS*
+
+<br>
+
+**Is there anything else in this chapter or approach you want to highlight or unpack?**
+
+<br>
+
+**SLIDE**: Big picture eval
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+### What are our key takeaways? 
+
+### (e.g. the important elements to engage productively with our community)
+
+<br>
+
+::: {.r-fit-text}
+
++ DOC'S KEY approach (Hughes 2007)
+
++ The Collaborative Approach (Clarke and Peterson 2016)
+
+:::
+
+::: notes
+
+GROUPS, discuss and get ready to report back!
+
+- **Where do we end up after all this work?**
+
+- **In other words, what are the key elements you believe are the most useful pieces of advice for domestic problem-solving in general terms?**
+
+<br>
+
+*ON BOARD*
+
+- ?
+
+<br>
+
+**SLIDE**: Sum it all up in a process
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+:::: {.r-fit-text}
+**Engaging Productively as Problem-Solvers**
+
+::: {.incremental}
+
+1) **Describe** the problem facing our community
+
+2) **Investigate** the relevant stakeholders
+
+3) **Frame** the problem
+
+4) **Design** a policy to address the problem
+
+5) Take **action** to push the plan forward!
+:::
+::::
+
+::: notes
+
+My general advice for community problem-solving goes something like this:
+
+<br>
+
+**REVEAL:** Step 1 focuses on establishing a baseline on the problem
+
+- Who or what is paying the costs?
+
+- What is the scientific basis of this problem?
+
+- What brought this problem to your attention?
+
+<br>
+
+**REVEAL:** Step 2 asks you to investigate the stakeholders
+
+- How do they define the basic concepts in play?
+
+- What are their preferred sources of wisdom or accountability?
+
+- Fundamentally speaking, do they already see this as a problem?
+
+<br>
+
+**REVEAL:** Step 3 asks you to develop a problem framing that will draw in as many stakeholders as possible.
+
+- Framing needs to present your problem in the most appealing light, AND
+
+- Make clear that this is a **public problem requiring a collective decision**
+
+<br>
+
+**REVEAL x 2:** Steps 4 and 5 still to come...
+
+<br>
+
+**Any questions on the process itself?**
+
+<br>
+
+**SLIDE**: Let's talk strengths and weaknesses of this general approach
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+:::: {.r-fit-text}
+**Engaging Productively as Problem-Solvers**
+
+1) **Describe** the problem facing our community
+
+2) **Investigate** the relevant stakeholders
+
+3) **Frame** the problem
+
+4) **Design** a policy to address the problem
+
+5) Take **action** to push the plan forward!
+::::
+
+::: notes
+
+Important to recognize that all plans involve trade-offs
+
+- **GROUPS, what are the strengths and weaknesses of adopting this approach to community problem solving?**
+
+<br>
+
+Strengths:
+
+- Empowers individuals to tackle real-world problems (e.g. are you willing to do all this work then I think you can make progress!)
+
+- This process is HIGHLY adaptable to the context of a given problem
+
+- Achieving change in society is hard, so I want a process that reinforces and incentivizes the small steps necessary to achieve great things
+
+    - Pushing the proverbial ball forward, even by just one of these steps is a VERY useful outcome for moving towards meaningful change
+    
+<br>
+
+Weaknesses:
+
+- May limit your role in defining the "good" or normative objectives, makes you a facilitator of action rather than a definer of the end goal
+
+- Assumes you can identify the key stakeholders and that they are open to working with you on this "problem"
+
+- Very focused on smaller problems (by # impacted, # involved, area impacted, etc)
+
+<br>
+
+**SLIDE**: Next class
+
+:::
+
+
+
+## For Next Class {background-image="Images/background-forest_v3.png"}
+
+<br>
+
+**Roundtable of Community Activists**
+
+- Community Partnership of the Ozarks
+
+- Missouri Coalition for the Environment
+
+- Missouri Guardrails
+
+- James River Basin Partnership
+
+- Missouri Prairie Foundation
+
+- Renew Missouri
+
+::: notes
+
+Next class we connect Section 1 to Section 2 of our semester
+
+- Section 2 moves us into our community to find a specific problem to work on
+
+- To help us do that we'll be heading into the community to do hands-on work AND inviting guests into class with local expertise
+
+<br>
+
+Next class we will be hosting a roundtable panel with local activists from these organizations
+
+- I'd like you to take this opportunity to learn about problem-solving in our community
+
+- What does the landscape of environmental problem-solving in Springfield and Missouri look like?
+
+<br>
+
+Your assignment is to review the websites for these groups and then propose a question for the panel
+
+- Details on Canvas!
+
+<br>
+
+Canvas DISCUSSION: Preparing for our Roundtable
+
+In class we will be hosting a roundtable of local commmunity activists and leaders in order to learn more about what they do, how they overcame the collective action problem and how we can get involved in their work.
+
+Before class you should review the website for each of the organizations and then submit AT LEAST one question for the panel that we can use during the roundtable session. Please don't submit a question already submitted to the discussion board (first-come, first-served).
+
+Let's make sure to show our guests we know the basics about who they are and what they do so we can get into the tougher material about how we make progress in our community. Take this as an opportunity to collect first-hand information from a group of people actively working on incredibly difficult problems in our community.
+
+:::

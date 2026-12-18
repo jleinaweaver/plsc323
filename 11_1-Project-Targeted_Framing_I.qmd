@@ -1,0 +1,253 @@
+---
+format: revealjs
+---
+
+## Today's Agenda {background-image="Images/background-forest_v3.png" .center}
+
+```{r}
+library(tidyverse)
+library(kableExtra)
+```
+
+<br>
+
+::: {.r-fit-text}
+
+**Section 3: Analyzing an Environmental Problem**
+
+- Identifying the Relevant Stakeholders
+
+:::
+
+<br>
+
+::: r-stack
+Justin Leinaweaver (Spring 2027)
+:::
+
+::: notes
+Prep for Class
+
+1. Record Canvas submissions
+
+<br>
+
+**SLIDE**: Announcements
+
+:::
+
+
+
+
+## Next Week {background-image="Images/background-forest_v3.png" .center}
+
+<br>
+
+**Tuesday**
+
+- No in-person class
+
+**Thursday**
+
+- Volunteering with the Watershed Committee at Valley Water Mill Park
+
+- 11am to 1pm
+
+::: notes
+
+Next week is our next trip into the community to do some good!
+
+- Tuesday we won't have class which represent some buying your time for the volunteering
+
+- Thursday we head to Valley Water Mill Park to volunteer with the Watershed Committee of the Ozarks
+
+<br>
+
+**Questions?**
+
+<br>
+
+**SLIDE**: Reporting back on the Community Garden
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png"}
+
+::: {.r-fit-text}
+**Volunteering at the SGF Community Garden**
+:::
+
+![](Images/11_1-SGF_Garden1.jpeg){.absolute width="475" left=0 bottom=125}
+
+![](Images/11_1-SGF_Garden2.webp){.absolute width="500" right=0}
+
+::: notes
+
+**Ok, how did you find the experience of volunteering at the Springfield Community Garden?**
+
+<br>
+
+- **What community problems does this project exist to address?**
+
+- **How are they working to address these problems?**
+
+- **Ideas for how we could help this community garden accomplish even more?**
+
+<br>
+
+**SLIDE**: Section 3 of our class
+
+:::
+
+
+
+## {background-image="Images/background-forest_v3.png" .center}
+
+**Section 3: Analyzing an Environmental Problem**
+
+- Wk 9 - The Elements of Successful Problem-solving
+- Wk 10 - Volunteering at the SGF Community Garden
+- Wk 11 - Analyzing Complex Problems (risk profiles)
+- Wk 12 - Volunteering with the Watershed Committee
+- Wk 13 - Analyzing Complex Problems (uncertainty, collective action problems)
+- Wk 14 - Volunteering with Ozark Greenway Trails
+- Wk 15 - Framing a Call to Action
+
+::: notes
+
+Our work so far:
+
+- Section 1 of our class set us up with the baseline concepts that underpin community policy-making
+
+- Section 2 helped us investigate the problems and key actors working on environmental problems in our community
+
+<br>
+
+Section 3 of our class has shifted us so that each of you have selected and will be investigating a specific environmental problem in our community
+
+- For today each of you has identified a stakeholder who is involved in the ongoing environmental problem you have selected
+
+- Over the next four weeks I will introduce you to a series of tools that will help you more deeply analyze this stakeholder
+
+- Then in the final week of our class you will develop a targeted argument meant to change the behavior of that stakeholder
+
+<br>
+
+It's a cool goal and one that roots itself in your ability to understand the motivations and needs of your chosen stakeholder.
+
+- This is not ultimately an exercise in top-down policy-making
+
+- We won't simply be appealing to government for new rules
+
+- You will frame the argument and call to action in such a way that it convinces the stakeholder to change
+
+<br>
+
+**Any big picture questions at this point?**
+
+<br>
+
+**SLIDE**: Today we make sure everybody has identified their stakeholder
+
+:::
+
+
+
+
+## Identifying a Stakeholder {background-image="Images/background-forest_v3.png" .center}
+
+1. What is the local environmental problem you are targeting?
+
+2. Who is the stakeholder you are targeting?
+
+3. How does this stakeholder directly contribute to our environmental problem?
+
+4. Why does this stakeholder do this "problematic" action(s)? In other words, what benefit do they derive from this action?
+
+::: notes
+
+Each of you submitted a briefing for your chosen stakeholder to Canvas today
+
+- In a couple of minutes I want you to share your briefing with the rest of the class
+
+- I want us all to have a stake in each others' projects
+
+- You are all working towards the same goals and the more you can practice these skills on different stakeholders and problems the better you will get at it
+
+<br>
+
+To start, everybody pair off and present your briefing to your partner.
+
+- Partners, make sure:
+
+1. All of the answers are concise and clear, and
+
+2. The stakeholder is involved in an ongoing environmental problem
+
+<br>
+
+**Questions?**
+
+- Ok, go!
+
+<br>
+
+Ok, now we zip around the room to hear all the arguments
+
+- Group, I want you to listen to each presenter and then give us
+
+1. Your assessment of what you've heard (e.g. is this clear enough?)
+
+2. How impactful would it be this problem to change this stakeholder's behavior?
+
+<br>
+
+*PRESENT and DISCUSS each*
+
+<br>
+
+ANNOUNCE: Across Section 3 of the class we will be exploring specific tools meant to help you analyze this stakeholder
+
+- Your first pass of the analysis will be due in Week 15
+
+- The final argument aimed at this stakeholder will be due before the close of our final exam window
+
+- BOTH of these assignments can be viewed on Canvas so you know where we're heading
+
+- My hope is that you will keep these assignments in mind as we do our in class work over the next few weeks
+
+<br>
+
+**SLIDE**: Next class
+
+:::
+
+
+
+## For Next Class {background-image="Images/background-forest_v3.png" .center}
+
+<br>
+
+**Analyzing Complex Problems (I)**
+
+- Identifying stakeholder's risk profiles and developing strategies to move them
+
+::: notes
+
+For next class you have readings and a Canvas assignment
+
+- The focus is on unpacking risk profiles and, hopefully, developing strategies to move them.
+
+<br>
+
+Canvas Assignment: Risk and Environmental Problems (5 pts)
+
+Diagram the arguments in our assigned readings for today.
+
+1. What is the central conclusion and AT LEAST THREE supporting premises in the Ehrlich and Ehrlich (2008) reading?
+2. What is the central conclusion and AT LEAST THREE supporting premises in the Simon (1993) reading?
+3. Which argument comes closer to your personal view of the risks and opportunities of a growing population? Why?
+
+:::
